@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Xioaruan912 Blog — 623 篇技术知识库与实战笔记">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060A"/>
+      <stop offset="52%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#070A11"/>
+    </linearGradient>
+    <radialGradient id="auroraBlue" cx="74%" cy="36%" r="50%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#5E5CE6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraEmerald" cx="22%" cy="86%" r="42%">
+      <stop offset="0%" stop-color="#30D158" stop-opacity="0.15"/>
+      <stop offset="55%" stop-color="#64D2FF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#30D158" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassStage" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#192236" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#0D121E" stop-opacity="0.97"/>
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="52%" stop-color="#64D2FF"/>
+      <stop offset="100%" stop-color="#30D158"/>
+    </linearGradient>
+    <linearGradient id="coreFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14233C"/>
+      <stop offset="100%" stop-color="#09101E"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="stageClip">
+      <rect x="0" y="0" width="504" height="352" rx="24"/>
+    </clipPath>
+    <filter id="stageShadow" x="-14%" y="-14%" width="128%" height="136%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.58"/>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sf { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes floatStage {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes auroraDrift {
+        0%, 100% { opacity: 0.78; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.04); }
+      }
+      @keyframes spinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes sonarPulse {
+        0% { transform: scale(0.85); opacity: 0.7; }
+        100% { transform: scale(1.9); opacity: 0; }
+      }
+      @keyframes beamFlow {
+        0% { stroke-dashoffset: 180; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes sheenSweep {
+        0% { transform: translateX(-260px) skewX(-22deg); opacity: 0; }
+        12% { opacity: 1; }
+        42% { transform: translateX(620px) skewX(-22deg); opacity: 1; }
+        46%, 100% { transform: translateX(620px) skewX(-22deg); opacity: 0; }
+      }
+      @keyframes dotBeat {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.45); opacity: 0.5; }
+      }
+      @keyframes cardBreath {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+      @keyframes ruleShimmer {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+
+      .stage-float { animation: floatStage 6.4s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
+      .aurora-pulse { transform-origin: 880px 180px; animation: auroraDrift 7.5s ease-in-out infinite; }
+      .ring-outer { transform-origin: 252px 176px; animation: spinCW 28s linear infinite; }
+      .ring-inner { transform-origin: 252px 176px; animation: spinCCW 20s linear infinite; }
+      .sonar-1 { transform-origin: 252px 176px; animation: sonarPulse 3.6s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .sonar-2 { transform-origin: 252px 176px; animation: sonarPulse 3.6s cubic-bezier(0.16, 1, 0.3, 1) 1.8s infinite; }
+      .beam { stroke-dasharray: 18 162; animation: beamFlow 3.2s linear infinite; }
+      .beam-d2 { stroke-dasharray: 18 162; animation: beamFlow 3.6s linear 0.6s infinite; }
+      .beam-d3 { stroke-dasharray: 18 162; animation: beamFlow 3.4s linear 1.2s infinite; }
+      .beam-d4 { stroke-dasharray: 18 162; animation: beamFlow 3.8s linear 1.8s infinite; }
+      .sheen { animation: sheenSweep 6.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .live-dot { transform-box: fill-box; transform-origin: center; animation: dotBeat 2.2s ease-in-out infinite; }
+      .sat-1 { animation: cardBreath 5.4s ease-in-out infinite; }
+      .sat-2 { animation: cardBreath 5.8s ease-in-out 0.9s infinite; }
+      .sat-3 { animation: cardBreath 5.6s ease-in-out 1.7s infinite; }
+      .sat-4 { animation: cardBreath 6.0s ease-in-out 2.4s infinite; }
+      .rule-glow { animation: ruleShimmer 4s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .stage-float, .aurora-pulse, .ring-outer, .ring-inner, .sonar-1, .sonar-2,
+        .beam, .beam-d2, .beam-d3, .beam-d4, .sheen, .live-dot,
+        .sat-1, .sat-2, .sat-3, .sat-4, .rule-glow { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Obsidian Titanium Canvas -->
+  <rect width="1200" height="480" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="480" rx="28" fill="url(#auroraBlue)" class="aurora-pulse"/>
+  <rect width="1200" height="480" rx="28" fill="url(#auroraEmerald)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="478.5" rx="27.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+
+  <!-- Left Editorial Column -->
+  <g transform="translate(64, 68)">
+    <!-- Status Pill (generous width, zero clipping) -->
+    <rect x="0" y="0" width="292" height="34" rx="17" fill="#0A84FF" fill-opacity="0.13" stroke="#64D2FF" stroke-opacity="0.32"/>
+    <circle cx="19" cy="17" r="4.5" fill="#30D158" class="live-dot"/>
+    <text x="34" y="21.5" class="sf" font-size="13" font-weight="600" fill="#A5D8FF" letter-spacing="0.2">Personal Knowledge Vault · 持续演进</text>
+
+    <!-- Primary Title -->
+    <text x="0" y="106" class="sf" font-size="62" font-weight="700" fill="#F5F5F7" letter-spacing="-1.8">Xioaruan912</text>
+    <text x="0" y="160" class="sf" font-size="38" font-weight="600" fill="#8E8E93" letter-spacing="-0.6">技术知识库与实战笔记</text>
+
+    <!-- Luminous Accent Rule -->
+    <rect x="0" y="182" width="164" height="3.5" rx="2" fill="url(#accentRule)" class="rule-glow"/>
+
+    <!-- Editorial Copy -->
+    <text x="0" y="226" class="sf" font-size="16.5" fill="#AEAEB2">沉淀 628 篇系统化笔记，横跨密码学、网络安全、底层开发与 AI 工程。</text>
+    <text x="0" y="254" class="sf" font-size="16.5" fill="#AEAEB2">从可证明安全与逆向实战，到内核原理与深度学习，构建个人第二大脑。</text>
+
+    <!-- Metric Capsules -->
+    <g transform="translate(0, 290)">
+      <rect x="0" y="0" width="148" height="54" rx="15" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <text x="16" y="25" class="sf" font-size="19" font-weight="700" fill="#F5F5F7">628 篇</text>
+      <text x="16" y="43" class="sf" font-size="11.5" fill="#8E8E93">结构化技术笔记</text>
+
+      <rect x="162" y="0" width="148" height="54" rx="15" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <text x="178" y="25" class="sf" font-size="19" font-weight="700" fill="#64D2FF">9 大领域</text>
+      <text x="178" y="43" class="sf" font-size="11.5" fill="#8E8E93">全栈知识图谱</text>
+
+      <rect x="324" y="0" width="156" height="54" rx="15" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11"/>
+      <text x="340" y="25" class="sf" font-size="19" font-weight="700" fill="#30D158">Auto.bat</text>
+      <text x="340" y="43" class="sf" font-size="11.5" fill="#8E8E93">智能一键 Git 同步</text>
+    </g>
+  </g>
+
+  <!-- Right Floating Kinetic Constellation Stage -->
+  <g transform="translate(636, 64)" filter="url(#stageShadow)">
+    <g class="stage-float">
+      <rect width="504" height="352" rx="24" fill="url(#glassStage)" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1.2"/>
+      <g clip-path="url(#stageClip)">
+        <!-- Precision Architectural Grid -->
+        <g stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+          <line x1="0" y1="88" x2="504" y2="88"/>
+          <line x1="0" y1="176" x2="504" y2="176"/>
+          <line x1="0" y1="264" x2="504" y2="264"/>
+          <line x1="126" y1="0" x2="126" y2="352"/>
+          <line x1="252" y1="0" x2="252" y2="352"/>
+          <line x1="378" y1="0" x2="378" y2="352"/>
+        </g>
+
+        <!-- Dual Counter-Rotating Orbital Rings -->
+        <circle cx="252" cy="176" r="134" fill="none" stroke="#0A84FF" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="5 9" class="ring-outer"/>
+        <circle cx="252" cy="176" r="88" fill="none" stroke="#64D2FF" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="28 12" class="ring-inner"/>
+
+        <!-- Expanding Sonar Ripples -->
+        <circle cx="252" cy="176" r="46" fill="none" stroke="#64D2FF" stroke-opacity="0.45" stroke-width="1.2" class="sonar-1"/>
+        <circle cx="252" cy="176" r="46" fill="none" stroke="#30D158" stroke-opacity="0.35" stroke-width="1.2" class="sonar-2"/>
+
+        <!-- Curved Energy Channels + Flowing Beams -->
+        <path id="p1" d="M 252 176 Q 178 142 108 92" fill="none" stroke="#0A84FF" stroke-opacity="0.28" stroke-width="1.5"/>
+        <path d="M 252 176 Q 178 142 108 92" fill="none" stroke="#64D2FF" stroke-width="2.6" stroke-linecap="round" class="beam"/>
+
+        <path id="p2" d="M 252 176 Q 326 142 396 92" fill="none" stroke="#BF5AF2" stroke-opacity="0.28" stroke-width="1.5"/>
+        <path d="M 252 176 Q 326 142 396 92" fill="none" stroke="#DA8FFF" stroke-width="2.6" stroke-linecap="round" class="beam-d2"/>
+
+        <path id="p3" d="M 252 176 Q 178 210 108 260" fill="none" stroke="#30D158" stroke-opacity="0.28" stroke-width="1.5"/>
+        <path d="M 252 176 Q 178 210 108 260" fill="none" stroke="#63E686" stroke-width="2.6" stroke-linecap="round" class="beam-d3"/>
+
+        <path id="p4" d="M 252 176 Q 326 210 396 260" fill="none" stroke="#FF9F0A" stroke-opacity="0.28" stroke-width="1.5"/>
+        <path d="M 252 176 Q 326 210 396 260" fill="none" stroke="#FFD60A" stroke-width="2.6" stroke-linecap="round" class="beam-d4"/>
+
+        <!-- Traveling Luminous Data Orbs (SMIL animateMotion) -->
+        <circle r="3.6" fill="#64D2FF" filter="url(#softGlow)">
+          <animateMotion dur="3.2s" repeatCount="indefinite" path="M 252 176 Q 178 142 108 92"/>
+        </circle>
+        <circle r="3.6" fill="#DA8FFF" filter="url(#softGlow)">
+          <animateMotion dur="3.6s" begin="0.6s" repeatCount="indefinite" path="M 252 176 Q 326 142 396 92"/>
+        </circle>
+        <circle r="3.6" fill="#63E686" filter="url(#softGlow)">
+          <animateMotion dur="3.4s" begin="1.2s" repeatCount="indefinite" path="M 252 176 Q 178 210 108 260"/>
+        </circle>
+        <circle r="3.6" fill="#FFD60A" filter="url(#softGlow)">
+          <animateMotion dur="3.8s" begin="1.8s" repeatCount="indefinite" path="M 252 176 Q 326 210 396 260"/>
+        </circle>
+
+        <!-- Central Neural Core -->
+        <circle cx="252" cy="176" r="46" fill="url(#coreFill)" stroke="#64D2FF" stroke-opacity="0.72" stroke-width="1.8"/>
+        <circle cx="252" cy="176" r="38" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+        <text x="252" y="172" text-anchor="middle" class="sf" font-size="16" font-weight="700" fill="#F5F5F7" letter-spacing="1.2">BLOG</text>
+        <text x="252" y="191" text-anchor="middle" class="mono" font-size="11" fill="#64D2FF">628 DOCS</text>
+
+        <!-- 4 Pillar Satellite Cards (outer g positions, inner g animates) -->
+        <g transform="translate(28, 44)">
+          <g class="sat-1">
+            <rect width="166" height="68" rx="16" fill="#121A2B" fill-opacity="0.96" stroke="#0A84FF" stroke-opacity="0.48"/>
+            <circle cx="22" cy="24" r="5" fill="#0A84FF"/>
+            <text x="36" y="28" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">01 网络安全</text>
+            <text x="18" y="51" class="mono" font-size="11" fill="#64D2FF">250 篇 · CTF / 逆向</text>
+          </g>
+        </g>
+
+        <g transform="translate(310, 44)">
+          <g class="sat-2">
+            <rect width="166" height="68" rx="16" fill="#121A2B" fill-opacity="0.96" stroke="#BF5AF2" stroke-opacity="0.48"/>
+            <circle cx="22" cy="24" r="5" fill="#BF5AF2"/>
+            <text x="36" y="28" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">02 系统开发</text>
+            <text x="18" y="51" class="mono" font-size="11" fill="#DA8FFF">247 篇 · 内核 / 全栈</text>
+          </g>
+        </g>
+
+        <g transform="translate(28, 240)">
+          <g class="sat-3">
+            <rect width="166" height="68" rx="16" fill="#121A2B" fill-opacity="0.96" stroke="#30D158" stroke-opacity="0.48"/>
+            <circle cx="22" cy="24" r="5" fill="#30D158"/>
+            <text x="36" y="28" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">00 密码学</text>
+            <text x="18" y="51" class="mono" font-size="11" fill="#63E686">20 篇 · 证明 / 论文</text>
+          </g>
+        </g>
+
+        <g transform="translate(310, 240)">
+          <g class="sat-4">
+            <rect width="166" height="68" rx="16" fill="#121A2B" fill-opacity="0.96" stroke="#FF9F0A" stroke-opacity="0.48"/>
+            <circle cx="22" cy="24" r="5" fill="#FF9F0A"/>
+            <text x="36" y="28" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">03-04 AI / DL</text>
+            <text x="18" y="51" class="mono" font-size="11" fill="#FFD60A">58 篇 · Workflow / PT</text>
+          </g>
+        </g>
+
+        <!-- Specular Light Sweep -->
+        <rect x="0" y="0" width="160" height="352" fill="url(#sheenGrad)" class="sheen"/>
+      </g>
+    </g>
+  </g>
+</svg>

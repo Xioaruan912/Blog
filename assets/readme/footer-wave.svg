@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="1200" height="124" role="img" aria-label="Xioaruan912 Blog Footer">
+  <defs>
+    <linearGradient id="bgF" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06080E"/>
+      <stop offset="50%" stop-color="#0C1220"/>
+      <stop offset="100%" stop-color="#06080E"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.1"/>
+      <stop offset="35%" stop-color="#64D2FF" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#BF5AF2" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#30D158" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#30D158" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#0A84FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#64D2FF" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="1200" height="124" rx="22"/>
+    </clipPath>
+    <style>
+      .sf { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes waveSlideA {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-600px); }
+      }
+      @keyframes waveSlideB {
+        0% { transform: translateX(-600px); }
+        100% { transform: translateX(0px); }
+      }
+      .w-a { animation: waveSlideA 11s linear infinite; }
+      .w-b { animation: waveSlideB 15s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .w-a, .w-b { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="124" fill="url(#bgF)"/>
+    <!-- Dual Seamless Kinetic Aurora Ribbons -->
+    <g class="w-a">
+      <path d="M 0 98 Q 150 76 300 98 T 600 98 T 900 98 T 1200 98 T 1500 98 T 1800 98" fill="none" stroke="url(#wave1)" stroke-width="2.2"/>
+    </g>
+    <g class="w-b">
+      <path d="M 0 106 Q 150 84 300 106 T 600 106 T 900 106 T 1200 106 T 1500 106 T 1800 106" fill="none" stroke="url(#wave2)" stroke-width="1.8"/>
+    </g>
+    <text x="600" y="44" text-anchor="middle" class="sf" font-size="16" font-weight="600" fill="#F5F5F7" letter-spacing="0.4">Keep Learning · Keep Exploring · Keep Building</text>
+    <text x="600" y="68" text-anchor="middle" class="mono" font-size="12" fill="#8E8E93">Xioaruan912 / Blog — Personal Technical Knowledge Vault</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="122.5" rx="21.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+</svg>

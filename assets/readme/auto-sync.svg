@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Auto.bat 智能 Git 一键同步工作流">
+  <defs>
+    <linearGradient id="bgS" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="100%" stop-color="#0E1422"/>
+    </linearGradient>
+    <linearGradient id="termCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171C29"/>
+      <stop offset="100%" stop-color="#0D1018"/>
+    </linearGradient>
+    <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="55%" stop-color="#64D2FF"/>
+      <stop offset="100%" stop-color="#30D158"/>
+    </linearGradient>
+    <filter id="glowS" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sf { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes lineIn1 { 0%, 5% { opacity: 0.55; } 14%, 90% { opacity: 1; } 100% { opacity: 0.55; } }
+      @keyframes lineIn2 { 0%, 18% { opacity: 0.48; } 28%, 90% { opacity: 1; } 100% { opacity: 0.48; } }
+      @keyframes lineIn3 { 0%, 34% { opacity: 0.48; } 44%, 90% { opacity: 1; } 100% { opacity: 0.48; } }
+      @keyframes lineIn4 { 0%, 50% { opacity: 0.48; } 62%, 90% { opacity: 1; } 100% { opacity: 0.48; } }
+      @keyframes cursorBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes syncFill {
+        0% { transform: scaleX(0.06); }
+        68% { transform: scaleX(1); }
+        88% { transform: scaleX(1); }
+        100% { transform: scaleX(0.06); }
+      }
+      @keyframes flowVert {
+        0% { stroke-dashoffset: 48; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes spinSync {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      .l1 { animation: lineIn1 6.4s ease-in-out infinite; }
+      .l2 { animation: lineIn2 6.4s ease-in-out infinite; }
+      .l3 { animation: lineIn3 6.4s ease-in-out infinite; }
+      .l4 { animation: lineIn4 6.4s ease-in-out infinite; }
+      .cursor { animation: cursorBlink 1.05s step-end infinite; }
+      .prog-fill { transform-box: fill-box; transform-origin: left center; animation: syncFill 6.4s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .v-flow { stroke-dasharray: 8 16; animation: flowVert 1.8s linear infinite; }
+      .sync-ring { transform-box: fill-box; transform-origin: center; animation: spinSync 8s linear infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .l1, .l2, .l3, .l4, .cursor, .prog-fill, .v-flow, .sync-ring { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" rx="26" fill="url(#bgS)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="25.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Left: Animated macOS-style Terminal Window -->
+  <g transform="translate(44, 34)">
+    <rect width="636" height="272" rx="18" fill="url(#termCard)" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <!-- Window Chrome -->
+    <path d="M 0 18 Q 0 0 18 0 L 618 0 Q 636 0 636 18 L 636 40 L 0 40 Z" fill="#1F2636"/>
+    <circle cx="22" cy="20" r="5.5" fill="#FF5F56"/>
+    <circle cx="40" cy="20" r="5.5" fill="#FFBD2E"/>
+    <circle cx="58" cy="20" r="5.5" fill="#27C93F"/>
+    <text x="318" y="24" text-anchor="middle" class="mono" font-size="12" fill="#98A2B3">Auto.bat — 智能 Git 同步引擎</text>
+
+    <!-- Terminal Lines -->
+    <g transform="translate(24, 70)">
+      <text x="0" y="0" class="mono" font-size="13.5" fill="#64D2FF">PS D:\Blog&gt;</text>
+      <text x="102" y="0" class="mono" font-size="13.5" font-weight="600" fill="#F5F5F7">.\Auto.bat --yes --no-pause</text>
+      <rect x="326" y="-12" width="8" height="15" rx="1.5" fill="#30D158" class="cursor"/>
+
+      <g class="l1">
+        <text x="0" y="34" class="mono" font-size="12.5" fill="#8E8E93">[1/4] 校验工作区、分支状态与 Git 锁文件...</text>
+        <text x="588" y="34" text-anchor="end" class="mono" font-size="12" fill="#30D158">PASS</text>
+      </g>
+      <g class="l2">
+        <text x="0" y="62" class="mono" font-size="12.5" fill="#AEAEB2">[2/4] 扫描变更：新增 1 · 删除 0 · 修改 1</text>
+        <text x="588" y="62" text-anchor="end" class="mono" font-size="12" fill="#64D2FF">DIFF</text>
+      </g>
+      <g class="l3">
+        <text x="0" y="90" class="mono" font-size="12.5" fill="#AEAEB2">[3/4] 生成提交：更新 Blog：新增 1，删除 0，其他修改 1</text>
+        <text x="588" y="90" text-anchor="end" class="mono" font-size="12" fill="#DA8FFF">AUTO</text>
+      </g>
+      <g class="l4">
+        <text x="0" y="118" class="mono" font-size="12.5" fill="#63E686">[4/4] ✓ 已安全推送至 origin/main（5 秒无人值守）</text>
+        <text x="588" y="118" text-anchor="end" class="mono" font-size="12" fill="#30D158">DONE</text>
+      </g>
+
+      <!-- Live Progress Track -->
+      <rect x="0" y="150" width="588" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="0" y="150" width="588" height="7" rx="3.5" fill="url(#progGrad)" class="prog-fill"/>
+      <text x="0" y="176" class="sf" font-size="11.5" fill="#8E8E93">单文件 PowerShell 混合脚本 · 支持 --check 仅本地检查 / 冲突保护</text>
+    </g>
+  </g>
+
+  <!-- Right: 3-Stage Animated Sync Architecture -->
+  <g transform="translate(716, 36)">
+    <text x="0" y="20" class="sf" font-size="19" font-weight="700" fill="#F5F5F7">写完即归档，零心智负担</text>
+    <text x="0" y="42" class="sf" font-size="12.5" fill="#8E8E93">把精力留给思考与实战，版本同步交给 Auto.bat</text>
+
+    <!-- Vertical Animated Spine -->
+    <line x1="28" y1="88" x2="28" y2="238" stroke="#0A84FF" stroke-opacity="0.25" stroke-width="2"/>
+    <line x1="28" y1="88" x2="28" y2="238" stroke="#64D2FF" stroke-width="2.4" stroke-linecap="round" class="v-flow"/>
+    <circle cx="28" r="4" fill="#64D2FF" filter="url(#glowS)">
+      <animate attributeName="cy" values="88;238" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Step 1 -->
+    <g transform="translate(0, 68)">
+      <circle cx="28" cy="24" r="16" fill="#121C30" stroke="#0A84FF" stroke-width="1.6"/>
+      <text x="28" y="29" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#64D2FF">01</text>
+      <text x="62" y="20" class="sf" font-size="14.5" font-weight="600" fill="#F5F5F7">按领域写入 Markdown</text>
+      <text x="62" y="40" class="sf" font-size="12" fill="#8E8E93">00–07 清晰编号目录，支持任意编辑器随时记录</text>
+    </g>
+
+    <!-- Step 2 -->
+    <g transform="translate(0, 142)">
+      <circle cx="28" cy="24" r="16" fill="#121C30" stroke="#BF5AF2" stroke-width="1.6" stroke-dasharray="14 6" class="sync-ring"/>
+      <text x="28" y="29" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#DA8FFF">02</text>
+      <text x="62" y="20" class="sf" font-size="14.5" font-weight="600" fill="#F5F5F7">双击 Auto.bat 自动体检与摘要</text>
+      <text x="62" y="40" class="sf" font-size="12" fill="#8E8E93">自动检测锁文件与冲突，5 秒无输入默认中文提交</text>
+    </g>
+
+    <!-- Step 3 -->
+    <g transform="translate(0, 216)">
+      <circle cx="28" cy="24" r="16" fill="#121C30" stroke="#30D158" stroke-width="1.6"/>
+      <text x="28" y="29" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#63E686">03</text>
+      <text x="62" y="20" class="sf" font-size="14.5" font-weight="600" fill="#F5F5F7">安全推送至 GitHub 知识库</text>
+      <text x="62" y="40" class="sf" font-size="12" fill="#8E8E93">自动统计增删改数量，保持清晰的 commit 历史脉络</text>
+    </g>
+  </g>
+</svg>

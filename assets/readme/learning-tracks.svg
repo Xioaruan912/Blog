@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-label="三大核心技术演进主线">
+  <defs>
+    <linearGradient id="bgT" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="100%" stop-color="#0E1320"/>
+    </linearGradient>
+    <linearGradient id="nodeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#192133"/>
+      <stop offset="100%" stop-color="#101522"/>
+    </linearGradient>
+    <filter id="orbGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sf { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes fiberFlow {
+        0% { stroke-dashoffset: 64; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .fiber-1 { stroke-dasharray: 10 22; animation: fiberFlow 2.1s linear infinite; }
+      .fiber-2 { stroke-dasharray: 10 22; animation: fiberFlow 2.5s linear infinite; }
+      .fiber-3 { stroke-dasharray: 10 22; animation: fiberFlow 2.3s linear infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .fiber-1, .fiber-2, .fiber-3 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="356" rx="26" fill="url(#bgT)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="354.5" rx="25.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Section Heading -->
+  <text x="44" y="46" class="sf" font-size="21" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">三条核心技术演进主线</text>
+  <text x="1156" y="46" text-anchor="end" class="mono" font-size="12" fill="#8E8E93">THEORY  →  PRACTICE  →  ENGINEERING</text>
+
+  <!-- Track 1: 密码学与安全攻防 -->
+  <g transform="translate(44, 76)">
+    <rect x="0" y="18" width="166" height="44" rx="12" fill="#0A84FF" fill-opacity="0.14" stroke="#0A84FF" stroke-opacity="0.45"/>
+    <text x="83" y="45" text-anchor="middle" class="sf" font-size="14" font-weight="600" fill="#8CC8FF">安全与密码主线</text>
+
+    <!-- Fiber line -->
+    <line x1="166" y1="40" x2="1096" y2="40" stroke="#0A84FF" stroke-opacity="0.22" stroke-width="2"/>
+    <line x1="166" y1="40" x2="1096" y2="40" stroke="#64D2FF" stroke-width="2.4" stroke-linecap="round" class="fiber-1"/>
+
+    <!-- Traveling Orb -->
+    <circle cx="176" cy="40" r="4.2" fill="#64D2FF" opacity="0" filter="url(#orbGlow)">
+      <animate attributeName="cx" values="176;1090" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- 3 Stage Nodes -->
+    <g transform="translate(210, 6)">
+      <rect width="268" height="68" rx="16" fill="url(#nodeFill)" stroke="#0A84FF" stroke-opacity="0.42"/>
+      <text x="18" y="29" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">01 · 密码学数学与证明</text>
+      <text x="18" y="51" class="mono" font-size="11.5" fill="#8E8E93">JoyOfCryptography / ABE 论文</text>
+    </g>
+    <g transform="translate(522, 6)">
+      <rect width="268" height="68" rx="16" fill="url(#nodeFill)" stroke="#0A84FF" stroke-opacity="0.42"/>
+      <text x="18" y="29" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">02 · 逆向分析与 CTF</text>
+      <text x="18" y="51" class="mono" font-size="11.5" fill="#8E8E93">PC / 安卓 / JS 逆向 · 250 篇</text>
+    </g>
+    <g transform="translate(834, 6)">
+      <rect width="278" height="68" rx="16" fill="url(#nodeFill)" stroke="#0A84FF" stroke-opacity="0.42"/>
+      <text x="18" y="29" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">03 · 攻防渗透与取证</text>
+      <text x="18" y="51" class="mono" font-size="11.5" fill="#8E8E93">内网渗透 · 免杀 · 流量与取证</text>
+    </g>
+  </g>
+
+  <!-- Track 2: 系统底层与全栈开发 -->
+  <g transform="translate(44, 166)">
+    <rect x="0" y="18" width="166" height="44" rx="12" fill="#BF5AF2" fill-opacity="0.14" stroke="#BF5AF2" stroke-opacity="0.45"/>
+    <text x="83" y="45" text-anchor="middle" class="sf" font-size="14" font-weight="600" fill="#E5B8FF">系统与工程主线</text>
+
+    <line x1="166" y1="40" x2="1096" y2="40" stroke="#BF5AF2" stroke-opacity="0.22" stroke-width="2"/>
+    <line x1="166" y1="40" x2="1096" y2="40" stroke="#DA8FFF" stroke-width="2.4" stroke-linecap="round" class="fiber-2"/>
+
+    <circle cx="176" cy="40" r="4.2" fill="#DA8FFF" opacity="0" filter="url(#orbGlow)">
+      <animate attributeName="cx" values="176;1090" dur="4.2s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4.2s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <g transform="translate(210, 6)">
+      <rect width="268" height="68" rx="16" fill="url(#nodeFill)" stroke="#BF5AF2" stroke-opacity="0.42"/>
+      <text x="18" y="29" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">01 · 多语言基石</text>
+      <text x="18" y="51" class="mono" font-size="11.5" fill="#8E8E93">C/C++ · Go · Rust · Java · Py</text>
+    </g>
+    <g transform="translate(522, 6)">
+      <rect width="268" height="68" rx="16" fill="url(#nodeFill)" stroke="#BF5AF2" stroke-opacity="0.42"/>
+      <text x="18" y="29" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">02 · 底层与内核原理</text>
+      <text x="18" y="51" class="mono" font-size="11.5" fill="#8E8E93">Win32 · PE 结构 · 内核开发</text>
+    </g>
+    <g transform="translate(834, 6)">
+      <rect width="278" height="68" rx="16" fill="url(#nodeFill)" stroke="#BF5AF2" stroke-opacity="0.42"/>
+      <text x="18" y="29" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">03 · 全栈应用与运维</text>
+      <text x="18" y="51" class="mono" font-size="11.5" fill="#8E8E93">前后端 · 移动开发 · VPS / CDN</text>
+    </g>
+  </g>
+
+  <!-- Track 3: AI 工程与深度学习 -->
+  <g transform="translate(44, 256)">
+    <rect x="0" y="18" width="166" height="44" rx="12" fill="#30D158" fill-opacity="0.14" stroke="#30D158" stroke-opacity="0.45"/>
+    <text x="83" y="45" text-anchor="middle" class="sf" font-size="14" font-weight="600" fill="#7CEB98">AI 与深度学习</text>
+
+    <line x1="166" y1="40" x2="1096" y2="40" stroke="#30D158" stroke-opacity="0.22" stroke-width="2"/>
+    <line x1="166" y1="40" x2="1096" y2="40" stroke="#63E686" stroke-width="2.4" stroke-linecap="round" class="fiber-3"/>
+
+    <circle cx="176" cy="40" r="4.2" fill="#63E686" opacity="0" filter="url(#orbGlow)">
+      <animate attributeName="cx" values="176;1090" dur="4.0s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4.0s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <g transform="translate(210, 6)">
+      <rect width="268" height="68" rx="16" fill="url(#nodeFill)" stroke="#30D158" stroke-opacity="0.42"/>
+      <text x="18" y="29" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">01 · 框架与理论课程</text>
+      <text x="18" y="51" class="mono" font-size="11.5" fill="#8E8E93">PyTorch · 李宏毅 · 李沐笔记</text>
+    </g>
+    <g transform="translate(522, 6)">
+      <rect width="268" height="68" rx="16" fill="url(#nodeFill)" stroke="#30D158" stroke-opacity="0.42"/>
+      <text x="18" y="29" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">02 · 模型复现与实验</text>
+      <text x="18" y="51" class="mono" font-size="11.5" fill="#8E8E93">神经网络笔记 · DCGAN 实验</text>
+    </g>
+    <g transform="translate(834, 6)">
+      <rect width="278" height="68" rx="16" fill="url(#nodeFill)" stroke="#30D158" stroke-opacity="0.42"/>
+      <text x="18" y="29" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">03 · Agent 与生成工作流</text>
+      <text x="18" y="51" class="mono" font-size="11.5" fill="#8E8E93">ComfyUI · 提示词 · Agent Skills</text>
+    </g>
+  </g>
+</svg>
