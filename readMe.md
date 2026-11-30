@@ -14,7 +14,7 @@
 </p>
 
 <h3>从可证明安全与逆向攻防，到系统内核与 AI 工程的个人第二大脑。</h3>
-<p>拒绝碎片化收藏 —— 所有笔记均按「00–07」领域结构化归档，配合 <code>Auto.bat</code> 一键智能同步。</p>
+<p>拒绝碎片化收藏 —— 所有笔记与工具按「00–10」领域结构化归档，配合 <code>Auto.bat</code> 一键智能同步。</p>
 
 </div>
 
@@ -85,16 +85,16 @@
         <li><a href="05_工具与环境/01_开发环境"><strong>01_开发环境</strong></a>：VS Code、Git、`uv` Python 环境、PowerShell 代理与 Java</li>
         <li><a href="05_工具与环境/02_学习工具"><strong>02_学习工具</strong></a>（Burp 插件开发） · <a href="05_工具与环境/03_服务器运维"><strong>03_服务器运维</strong></a>（自建服务 / CDN / 备份）</li>
         <li><a href="05_工具与环境/04_VPS与网络"><strong>04_VPS与网络</strong></a>（线路回程检测） · <a href="05_工具与环境/05_网络代理"><strong>05_网络代理</strong></a></li>
-        <li><a href="Xcript"><strong>Xcript 脚本库</strong></a>（VPS / Windows 一键脚本） · <a href="EverythingRules"><strong>EverythingRules</strong></a>（Clash / Loon 规则与配置）</li>
+        <li><a href="09_Xcript"><strong>09_Xcript 脚本库</strong></a>（VPS / Windows 一键脚本） · <a href="10_EverythingRules"><strong>10_EverythingRules</strong></a>（Clash / Loon 规则与配置）</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="06_好物分享">06_好物分享</a> · <a href="07_问题记录">07_问题记录</a> · <a href="日常生活">日常生活</a>（12 篇）</h3>
+      <h3><a href="06_好物分享">06_好物分享</a> · <a href="07_问题记录">07_问题记录</a> · <a href="08_日常生活">08_日常生活</a>（12 篇）</h3>
       <p>技术之外的效率好物、硬件踩坑实录与个人生活记录：</p>
       <ul>
         <li><a href="06_好物分享"><strong>06_好物分享</strong></a>：影音娱乐、效率工具与网络资源探索</li>
         <li><a href="07_问题记录"><strong>07_问题记录</strong></a>：硬件与设备故障排查（如天选 2 掉显卡深度排障）</li>
-        <li><a href="日常生活"><strong>日常生活</strong></a>：个人日常与健康管理记录</li>
+        <li><a href="08_日常生活"><strong>08_日常生活</strong></a>：个人日常与健康管理记录</li>
       </ul>
     </td>
   </tr>
@@ -114,9 +114,9 @@
 | [`05_工具与环境`](05_工具与环境) | 开发环境、Burp 学习工具、服务器运维（自建服务/CDN/备份）、VPS 与网络代理 | `43` | [进入目录 →](05_工具与环境) |
 | [`06_好物分享`](06_好物分享) | 实用工具、影音娱乐与资源探索 | `9` | [进入目录 →](06_好物分享) |
 | [`07_问题记录`](07_问题记录) | 电脑与硬件设备故障排查记录 | `1` | [进入目录 →](07_问题记录) |
-| [`日常生活`](日常生活) | 日常生活与个人成长记录 | `2` | [进入目录 →](日常生活) |
-| [`Xcript`](Xcript) | VPS / Windows 自动化脚本库（Docker、证书、备份、Codex 切换器、按进程代理） | `16 脚本 / 3 文档` | [进入目录 →](Xcript) |
-| [`EverythingRules`](EverythingRules) | Clash / Loon 分流规则集、代理配置与 Apex 游戏画面配置 | `333 规则配置` | [进入目录 →](EverythingRules) |
+| [`08_日常生活`](08_日常生活) | 日常生活与个人成长记录 | `2` | [进入目录 →](08_日常生活) |
+| [`09_Xcript`](09_Xcript) | VPS / Windows 自动化脚本库（Docker、证书、备份、Codex 切换器、按进程代理） | `16 脚本 / 3 文档` | [进入目录 →](09_Xcript) |
+| [`10_EverythingRules`](10_EverythingRules) | Clash / Loon 分流规则集、代理配置与 Apex 游戏画面配置 | `333 规则配置` | [进入目录 →](10_EverythingRules) |
 
 ---
 
@@ -156,9 +156,9 @@ Blog/
 ├── 05_工具与环境/        # 开发环境、Burp 插件、服务器运维 (自建服务/CDN/备份)、VPS 与代理
 ├── 06_好物分享/          # 娱乐与实用资源探索
 ├── 07_问题记录/          # 电脑与设备故障排查记录
-├── 日常生活/             # 日常生活记录
-├── Xcript/               # Linux / Windows 运维与工具脚本库（原独立仓库整合）
-├── EverythingRules/      # Clash / Loon 分流规则与代理/游戏配置库（原独立仓库整合）
+├── 08_日常生活/          # 日常生活记录
+├── 09_Xcript/            # Linux / Windows 运维与工具脚本库（原独立仓库整合）
+├── 10_EverythingRules/   # Clash / Loon 分流规则与代理/游戏配置库（原独立仓库整合）
 ├── assets/readme/        # Apple 风格高动效 SVG 视觉矩阵
 ├── Auto.bat              # 单文件 PowerShell 智能 Git 自动同步脚本
 └── readMe.md             # 仓库首页导航说明

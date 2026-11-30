@@ -130,12 +130,12 @@
 
           <rect x="0" y="72" width="604" height="30" rx="8" fill="#0A84FF" fill-opacity="0.11" stroke="#64D2FF" stroke-opacity="0.28"/>
           <circle cx="14" cy="87" r="3.5" fill="#30D158"/>
-          <text x="26" y="91" class="mono" font-size="11.5" fill="#A5D8FF">日常生活 1→2 篇 (+1)  ·  同步 readMe.md / hero.svg / knowledge-map.svg</text>
+          <text x="26" y="91" class="mono" font-size="11.5" fill="#A5D8FF">08_日常生活 1→2 篇 (+1)  ·  同步 readMe.md / hero.svg / knowledge-map.svg</text>
         </g>
 
         <!-- Step 3 -->
         <g class="l3">
-          <text x="0" y="128" class="mono" font-size="12.5" fill="#D1D1D6">[3/4] 智能摘要：更新 Blog [日常生活]：新增 1 · 统计同步</text>
+          <text x="0" y="128" class="mono" font-size="12.5" fill="#D1D1D6">[3/4] 智能摘要：更新 Blog [08_日常生活]：新增 1 · 统计同步</text>
           <text x="604" y="128" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#DA8FFF">AUTO</text>
         </g>
 

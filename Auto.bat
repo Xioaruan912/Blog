@@ -25,7 +25,7 @@ $DocExtensions = @(
     '.docx', '.doc', '.xlsx', '.xls', '.pptx', '.ppt',
     '.txt', '.ipynb', '.xmind', '.html', '.htm', '.csv', '.canvas', '.rtf'
 )
-$ExcludedTopDirs = @('assets', 'node_modules', 'dist', 'build', 'tmp', 'temp', '_site', 'xcript', 'everythingrules')
+$ExcludedTopDirs = @('assets', 'node_modules', 'dist', 'build', 'tmp', 'temp', '_site', 'xcript', 'everythingrules', '09_xcript', '10_everythingrules')
 $ExcludedSubDirs = @('.git', 'node_modules', '__pycache__', '.obsidian', '.trash')
 $ScriptExtensions = @('.sh', '.bat', '.cmd', '.ps1', '.py', '.js')
 $RuleExtensions   = @('.yaml', '.yml', '.list', '.lcf', '.js', '.txt', '.conf', '.ini', '.md')
@@ -234,9 +234,9 @@ function Get-BlogInventory([string]$RootPath) {
     $map = @{}
     foreach ($c in $categories) { $map[$c.Name] = $c.Total }
 
-    # Scan integrated engineering modules (Xcript / EverythingRules)
+    # Scan integrated engineering modules (09_Xcript / 10_EverythingRules)
     $modules = @()
-    $xcriptPath = Join-Path $RootPath 'Xcript'
+    $xcriptPath = Join-Path $RootPath '09_Xcript'
     if (Test-Path -LiteralPath $xcriptPath) {
         $xScripts = 0; $xDocs = 0
         foreach ($f in (Get-ChildItem -LiteralPath $xcriptPath -Recurse -File -ErrorAction SilentlyContinue)) {
@@ -245,9 +245,9 @@ function Get-BlogInventory([string]$RootPath) {
             if ($ScriptExtensions -contains $ext) { $xScripts++ }
             elseif ($ext -eq '.md' -or $ext -eq '.markdown') { $xDocs++ }
         }
-        $modules += [PSCustomObject]@{ Name = 'Xcript'; Label = "$xScripts 脚本 / $xDocs 文档" }
+        $modules += [PSCustomObject]@{ Name = '09_Xcript'; Label = "$xScripts 脚本 / $xDocs 文档" }
     }
-    $rulesPath = Join-Path $RootPath 'EverythingRules'
+    $rulesPath = Join-Path $RootPath '10_EverythingRules'
     if (Test-Path -LiteralPath $rulesPath) {
         $rCount = 0
         foreach ($f in (Get-ChildItem -LiteralPath $rulesPath -Recurse -File -ErrorAction SilentlyContinue)) {
@@ -255,7 +255,7 @@ function Get-BlogInventory([string]$RootPath) {
             $ext = $f.Extension.ToLowerInvariant()
             if ($RuleExtensions -contains $ext) { $rCount++ }
         }
-        $modules += [PSCustomObject]@{ Name = 'EverythingRules'; Label = "$rCount 规则配置" }
+        $modules += [PSCustomObject]@{ Name = '10_EverythingRules'; Label = "$rCount 规则配置" }
     }
 
     return [PSCustomObject]@{
@@ -298,9 +298,9 @@ function Sync-BlogMetadata([string]$RootPath, $Inventory, [switch]$DryRun) {
     $c05 = Get-Count $m '05_工具与环境'
     $c06 = Get-Count $m '06_好物分享'
     $c07 = Get-Count $m '07_问题记录'
-    $cLife = Get-Count $m '日常生活'
+    $cLife = Get-Count $m '08_日常生活'
 
-    $knownNames = @('00_密码学','01_网络安全','02_开发','03_AI','04_深度学习','05_工具与环境','06_好物分享','07_问题记录','日常生活')
+    $knownNames = @('00_密码学','01_网络安全','02_开发','03_AI','04_深度学习','05_工具与环境','06_好物分享','07_问题记录','08_日常生活')
     $extraCount = 0
     foreach ($cat in $Inventory.Categories) {
         if ($knownNames -notcontains $cat.Name) { $extraCount += $cat.Total }
@@ -310,7 +310,7 @@ function Sync-BlogMetadata([string]$RootPath, $Inventory, [switch]$DryRun) {
     $aiDl       = $c03 + $c04
     $miscGroup  = $c06 + $c07 + $cLife + $extraCount
     $probLife   = $c07 + $cLife + $extraCount
-    $techDomains = [Math]::Max(1, $domains - ($(if ($m.ContainsKey('日常生活')) { 1 } else { 0 })))
+    $techDomains = [Math]::Max(1, $domains - ($(if ($m.ContainsKey('08_日常生活')) { 1 } else { 0 })))
 
     $updatedFiles = @()
     $deltas = @{}
@@ -346,7 +346,7 @@ function Sync-BlogMetadata([string]$RootPath, $Inventory, [switch]$DryRun) {
     $readme = [regex]::Replace($readme, '(02_开发</a>\s*·\s*系统底层与多语言全栈（)\d+( 篇）)', "`${1}${c02}`${2}")
     $readme = [regex]::Replace($readme, '(04_深度学习</a>\s*·\s*智能工程体系（)\d+( 篇）)', "`${1}${aiDl}`${2}")
     $readme = [regex]::Replace($readme, '(05_工具与环境</a>\s*·\s*研发效能与自建基建（)\d+( 篇）)', "`${1}${c05}`${2}")
-    $readme = [regex]::Replace($readme, '(日常生活</a>（)\d+( 篇）)', "`${1}${miscGroup}`${2}")
+    $readme = [regex]::Replace($readme, '(08_日常生活</a>（)\d+( 篇）)', "`${1}${miscGroup}`${2}")
 
     # Directory lookup table counts + auto-append newly discovered top-level categories
     $missingRows = @()

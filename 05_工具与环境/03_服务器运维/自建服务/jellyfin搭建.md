@@ -7,7 +7,7 @@ https://jellyfin.org/
 然后安装以下脚本
 
 ```
-curl -sSL -o Jellyfin.sh "https://raw.githubusercontent.com/Xioaruan912/Blog/main/Xcript/linux/app/jellyfin.sh" && chmod +x Jellyfin.sh && ./Jellyfin.sh && rm Jellyfin.sh
+curl -sSL -o Jellyfin.sh "https://raw.githubusercontent.com/Xioaruan912/Blog/main/09_Xcript/linux/app/jellyfin.sh" && chmod +x Jellyfin.sh && ./Jellyfin.sh && rm Jellyfin.sh
 ```
 
 配置rclone

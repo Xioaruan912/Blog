@@ -28,7 +28,7 @@ apt install unzip curl wget git sudo -y
 安装 转发脚本
 
 ```
-curl -sSL -o realm.sh "https://raw.githubusercontent.com/Xioaruan912/Blog/main/Xcript/linux/network/realm.sh" && chmod +x realm.sh && ./realm.sh && rm realm.sh
+curl -sSL -o realm.sh "https://raw.githubusercontent.com/Xioaruan912/Blog/main/09_Xcript/linux/network/realm.sh" && chmod +x realm.sh && ./realm.sh && rm realm.sh
 ```
 
 这里就暂时配置完毕
@@ -38,7 +38,7 @@ curl -sSL -o realm.sh "https://raw.githubusercontent.com/Xioaruan912/Blog/main/X
 也可以dd  安装脚本
 
 ```
-curl -sSL -o realm.sh "https://raw.githubusercontent.com/Xioaruan912/Blog/main/Xcript/linux/network/realm.sh" && chmod +x realm.sh && ./realm.sh && rm realm.sh
+curl -sSL -o realm.sh "https://raw.githubusercontent.com/Xioaruan912/Blog/main/09_Xcript/linux/network/realm.sh" && chmod +x realm.sh && ./realm.sh && rm realm.sh
 ```
 
 

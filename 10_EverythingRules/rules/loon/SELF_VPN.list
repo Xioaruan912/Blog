@@ -1,0 +1,18 @@
+#!name=自用代理分流-走代理
+#!author=EVND
+#!raw-url=https://raw.githubusercontent.com/Xioaruan912/Blog/main/10_EverythingRules/rules/loon/SELF_VPN.list
+#!date=2025-11-09 02:06:36
+#############################################
+
+DOMAIN,abce.722225.xyz
+DOMAIN,abce.123242.xyz
+DOMAIN,www.guguyun.com
+DOMAIN,www.ggy.net
+DOMAIN-SUFFIX,idcflare.com
+DOMAIN-SUFFIX,deepflood.com
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,playz.mjji.de
+DOMAIN-SUFFIX,emby.heisi.org
+DOMAIN-SUFFIX,lite.cn2gias.uk
+DOMAIN-SUFFIX,lowendtalk.com
