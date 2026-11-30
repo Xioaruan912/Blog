@@ -25,7 +25,7 @@
 Linux 一键脚本：
 
 ```sh
-bash <(curl -sSL https://raw.githubusercontent.com/Xioaruan912/Xcript/main/linux/backup/rclone.sh)
+bash <(curl -sSL https://raw.githubusercontent.com/Xioaruan912/Blog/main/Xcript/linux/backup/rclone.sh)
 ```
 
 或官方脚本：

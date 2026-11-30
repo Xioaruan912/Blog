@@ -27,7 +27,7 @@ git clone https://ghfast.top/https://github.com/nelvko/clash-for-linux-install.g
 安装python
 
 ```
-curl -sSL -o miniconda.sh "https://raw.githubusercontent.com/Xioaruan912/Xcript/main/sh/miniconda.sh" && chmod +x miniconda.sh && ./miniconda.sh && rm miniconda.sh
+curl -sSL -o miniconda.sh "https://raw.githubusercontent.com/Xioaruan912/Blog/main/Xcript/linux/basic/miniconda.sh" && chmod +x miniconda.sh && ./miniconda.sh && rm miniconda.sh
 ```
 
 这样就差不多可以享受 国内机器了

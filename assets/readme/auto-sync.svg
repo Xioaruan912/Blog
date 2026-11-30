@@ -1,18 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Auto.bat 智能 Git 一键同步工作流">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Auto.bat v2 智能知识库同步引擎 — 全格式文档统计、README 与 SVG 实时联动">
   <defs>
     <linearGradient id="bgS" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07090F"/>
-      <stop offset="100%" stop-color="#0E1422"/>
+      <stop offset="0%" stop-color="#06080E"/>
+      <stop offset="55%" stop-color="#0B111E"/>
+      <stop offset="100%" stop-color="#080C15"/>
     </linearGradient>
+    <radialGradient id="glowBlue" cx="26%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="84%" cy="82%" r="42%">
+      <stop offset="0%" stop-color="#30D158" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#30D158" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="termCard" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#171C29"/>
-      <stop offset="100%" stop-color="#0D1018"/>
+      <stop offset="0%" stop-color="#171E2E"/>
+      <stop offset="100%" stop-color="#0C1019"/>
     </linearGradient>
     <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0A84FF"/>
-      <stop offset="55%" stop-color="#64D2FF"/>
+      <stop offset="52%" stop-color="#64D2FF"/>
       <stop offset="100%" stop-color="#30D158"/>
     </linearGradient>
+    <linearGradient id="sheenS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="0" y="0" width="652" height="312" rx="18"/>
+    </clipPath>
+    <filter id="termShadow" x="-10%" y="-10%" width="120%" height="126%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
     <filter id="glowS" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
@@ -24,10 +44,10 @@
       .sf { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
 
-      @keyframes lineIn1 { 0%, 5% { opacity: 0.55; } 14%, 90% { opacity: 1; } 100% { opacity: 0.55; } }
-      @keyframes lineIn2 { 0%, 18% { opacity: 0.48; } 28%, 90% { opacity: 1; } 100% { opacity: 0.48; } }
-      @keyframes lineIn3 { 0%, 34% { opacity: 0.48; } 44%, 90% { opacity: 1; } 100% { opacity: 0.48; } }
-      @keyframes lineIn4 { 0%, 50% { opacity: 0.48; } 62%, 90% { opacity: 1; } 100% { opacity: 0.48; } }
+      @keyframes lineIn1 { 0%, 4% { opacity: 0.55; } 12%, 90% { opacity: 1; } 100% { opacity: 0.55; } }
+      @keyframes lineIn2 { 0%, 16% { opacity: 0.45; } 26%, 90% { opacity: 1; } 100% { opacity: 0.45; } }
+      @keyframes lineIn3 { 0%, 32% { opacity: 0.45; } 44%, 90% { opacity: 1; } 100% { opacity: 0.45; } }
+      @keyframes lineIn4 { 0%, 50% { opacity: 0.45; } 62%, 90% { opacity: 1; } 100% { opacity: 0.45; } }
       @keyframes cursorBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
       @keyframes syncFill {
         0% { transform: scaleX(0.06); }
@@ -43,99 +63,144 @@
         from { transform: rotate(0deg); }
         to { transform: rotate(360deg); }
       }
+      @keyframes sheenMove {
+        0% { transform: translateX(-220px) skewX(-20deg); opacity: 0; }
+        15% { opacity: 1; }
+        46% { transform: translateX(760px) skewX(-20deg); opacity: 1; }
+        50%, 100% { transform: translateX(760px) skewX(-20deg); opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
 
-      .l1 { animation: lineIn1 6.4s ease-in-out infinite; }
-      .l2 { animation: lineIn2 6.4s ease-in-out infinite; }
-      .l3 { animation: lineIn3 6.4s ease-in-out infinite; }
-      .l4 { animation: lineIn4 6.4s ease-in-out infinite; }
+      .l1 { animation: lineIn1 6.8s ease-in-out infinite; }
+      .l2 { animation: lineIn2 6.8s ease-in-out infinite; }
+      .l3 { animation: lineIn3 6.8s ease-in-out infinite; }
+      .l4 { animation: lineIn4 6.8s ease-in-out infinite; }
       .cursor { animation: cursorBlink 1.05s step-end infinite; }
-      .prog-fill { transform-box: fill-box; transform-origin: left center; animation: syncFill 6.4s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .prog-fill { transform-box: fill-box; transform-origin: left center; animation: syncFill 6.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
       .v-flow { stroke-dasharray: 8 16; animation: flowVert 1.8s linear infinite; }
       .sync-ring { transform-box: fill-box; transform-origin: center; animation: spinSync 8s linear infinite; }
+      .sheen { animation: sheenMove 7.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .dot-live { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
 
       @media (prefers-reduced-motion: reduce) {
-        .l1, .l2, .l3, .l4, .cursor, .prog-fill, .v-flow, .sync-ring { animation: none; opacity: 1; }
+        .l1, .l2, .l3, .l4, .cursor, .prog-fill, .v-flow, .sync-ring, .sheen, .dot-live { animation: none; opacity: 1; }
       }
     </style>
   </defs>
 
-  <rect width="1200" height="340" rx="26" fill="url(#bgS)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="25.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+  <!-- Obsidian Titanium Canvas -->
+  <rect width="1200" height="380" rx="26" fill="url(#bgS)"/>
+  <rect width="1200" height="380" rx="26" fill="url(#glowBlue)"/>
+  <rect width="1200" height="380" rx="26" fill="url(#glowGreen)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="25.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
 
-  <!-- Left: Animated macOS-style Terminal Window -->
-  <g transform="translate(44, 34)">
-    <rect width="636" height="272" rx="18" fill="url(#termCard)" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <!-- Window Chrome -->
-    <path d="M 0 18 Q 0 0 18 0 L 618 0 Q 636 0 636 18 L 636 40 L 0 40 Z" fill="#1F2636"/>
-    <circle cx="22" cy="20" r="5.5" fill="#FF5F56"/>
-    <circle cx="40" cy="20" r="5.5" fill="#FFBD2E"/>
-    <circle cx="58" cy="20" r="5.5" fill="#27C93F"/>
-    <text x="318" y="24" text-anchor="middle" class="mono" font-size="12" fill="#98A2B3">Auto.bat — 智能 Git 同步引擎</text>
+  <!-- Left: Animated macOS Titanium Terminal Stage -->
+  <g transform="translate(40, 34)" filter="url(#termShadow)">
+    <g clip-path="url(#termClip)">
+      <rect width="652" height="312" rx="18" fill="url(#termCard)"/>
 
-    <!-- Terminal Lines -->
-    <g transform="translate(24, 70)">
-      <text x="0" y="0" class="mono" font-size="13.5" fill="#64D2FF">PS D:\Blog&gt;</text>
-      <text x="102" y="0" class="mono" font-size="13.5" font-weight="600" fill="#F5F5F7">.\Auto.bat --yes --no-pause</text>
-      <rect x="326" y="-12" width="8" height="15" rx="1.5" fill="#30D158" class="cursor"/>
+      <!-- Window Chrome -->
+      <rect x="0" y="0" width="652" height="42" fill="#1F2739"/>
+      <line x1="0" y1="42" x2="652" y2="42" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+      <circle cx="22" cy="21" r="5.5" fill="#FF5F56"/>
+      <circle cx="40" cy="21" r="5.5" fill="#FFBD2E"/>
+      <circle cx="58" cy="21" r="5.5" fill="#27C93F"/>
+      <text x="326" y="25" text-anchor="middle" class="mono" font-size="12" fill="#A9B4C7">Auto.bat v2 — 智能知识库同步引擎</text>
+      <circle cx="626" cy="21" r="4" fill="#30D158" class="dot-live"/>
 
-      <g class="l1">
-        <text x="0" y="34" class="mono" font-size="12.5" fill="#8E8E93">[1/4] 校验工作区、分支状态与 Git 锁文件...</text>
-        <text x="588" y="34" text-anchor="end" class="mono" font-size="12" fill="#30D158">PASS</text>
-      </g>
-      <g class="l2">
-        <text x="0" y="62" class="mono" font-size="12.5" fill="#AEAEB2">[2/4] 扫描变更：新增 1 · 删除 0 · 修改 1</text>
-        <text x="588" y="62" text-anchor="end" class="mono" font-size="12" fill="#64D2FF">DIFF</text>
-      </g>
-      <g class="l3">
-        <text x="0" y="90" class="mono" font-size="12.5" fill="#AEAEB2">[3/4] 生成提交：更新 Blog：新增 1，删除 0，其他修改 1</text>
-        <text x="588" y="90" text-anchor="end" class="mono" font-size="12" fill="#DA8FFF">AUTO</text>
-      </g>
-      <g class="l4">
-        <text x="0" y="118" class="mono" font-size="12.5" fill="#63E686">[4/4] ✓ 已安全推送至 origin/main（5 秒无人值守）</text>
-        <text x="588" y="118" text-anchor="end" class="mono" font-size="12" fill="#30D158">DONE</text>
+      <!-- Terminal Body -->
+      <g transform="translate(24, 68)">
+        <text x="0" y="0" class="mono" font-size="13" fill="#64D2FF">PS C:\Blog&gt;</text>
+        <text x="96" y="0" class="mono" font-size="13" font-weight="600" fill="#F5F5F7">.\Auto.bat --yes --no-pause</text>
+        <rect x="324" y="-11.5" width="7.5" height="14.5" rx="1.5" fill="#30D158" class="cursor"/>
+
+        <!-- Step 1 -->
+        <g class="l1">
+          <text x="0" y="32" class="mono" font-size="12.5" fill="#8E8E93">[1/4] 校验工作区、分支状态与 Git 锁文件</text>
+          <text x="604" y="32" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#30D158">PASS</text>
+        </g>
+
+        <!-- Step 2 + Live Delta Capsule -->
+        <g class="l2">
+          <text x="0" y="60" class="mono" font-size="12.5" fill="#D1D1D6">[2/4] 全格式扫描 · 自动刷新 README 与 SVG 图谱</text>
+          <text x="604" y="60" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#64D2FF">SYNCED</text>
+
+          <rect x="0" y="72" width="604" height="30" rx="8" fill="#0A84FF" fill-opacity="0.11" stroke="#64D2FF" stroke-opacity="0.28"/>
+          <circle cx="14" cy="87" r="3.5" fill="#30D158"/>
+          <text x="26" y="91" class="mono" font-size="11.5" fill="#A5D8FF">日常生活 1→2 篇 (+1)  ·  同步 readMe.md / hero.svg / knowledge-map.svg</text>
+        </g>
+
+        <!-- Step 3 -->
+        <g class="l3">
+          <text x="0" y="128" class="mono" font-size="12.5" fill="#D1D1D6">[3/4] 智能摘要：更新 Blog [日常生活]：新增 1 · 统计同步</text>
+          <text x="604" y="128" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#DA8FFF">AUTO</text>
+        </g>
+
+        <!-- Step 4 -->
+        <g class="l4">
+          <text x="0" y="156" class="mono" font-size="12.5" fill="#63E686">[4/4] ✓ 变基保护通过，已安全推送至 origin/main</text>
+          <text x="604" y="156" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#30D158">DONE</text>
+        </g>
+
+        <!-- Live Progress Track -->
+        <rect x="0" y="184" width="604" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.08"/>
+        <rect x="0" y="184" width="604" height="7" rx="3.5" fill="url(#progGrad)" class="prog-fill"/>
+
+        <!-- Mode Hints -->
+        <text x="0" y="214" class="sf" font-size="11.5" fill="#8E8E93">支持：--check 体检预览 · --sync-readme 仅刷统计 · --no-readme 通用同步</text>
       </g>
 
-      <!-- Live Progress Track -->
-      <rect x="0" y="150" width="588" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.08"/>
-      <rect x="0" y="150" width="588" height="7" rx="3.5" fill="url(#progGrad)" class="prog-fill"/>
-      <text x="0" y="176" class="sf" font-size="11.5" fill="#8E8E93">单文件 PowerShell 混合脚本 · 支持 --check 仅本地检查 / 冲突保护</text>
+      <!-- Specular Sweep -->
+      <rect x="0" y="0" width="140" height="312" fill="url(#sheenS)" class="sheen"/>
     </g>
+    <rect width="652" height="312" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
   </g>
 
-  <!-- Right: 3-Stage Animated Sync Architecture -->
-  <g transform="translate(716, 36)">
-    <text x="0" y="20" class="sf" font-size="19" font-weight="700" fill="#F5F5F7">写完即归档，零心智负担</text>
-    <text x="0" y="42" class="sf" font-size="12.5" fill="#8E8E93">把精力留给思考与实战，版本同步交给 Auto.bat</text>
+  <!-- Right: 4-Stage Kinetic Sync Architecture -->
+  <g transform="translate(724, 34)">
+    <text x="0" y="22" class="sf" font-size="20" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">写完即归档，数据永不滞后</text>
+    <text x="0" y="44" class="sf" font-size="12.5" fill="#8E8E93">每次同步自动重算全库指标并联动 README 与动态图谱</text>
 
     <!-- Vertical Animated Spine -->
-    <line x1="28" y1="88" x2="28" y2="238" stroke="#0A84FF" stroke-opacity="0.25" stroke-width="2"/>
-    <line x1="28" y1="88" x2="28" y2="238" stroke="#64D2FF" stroke-width="2.4" stroke-linecap="round" class="v-flow"/>
-    <circle cx="28" r="4" fill="#64D2FF" filter="url(#glowS)">
-      <animate attributeName="cy" values="88;238" dur="2.8s" repeatCount="indefinite"/>
+    <line x1="22" y1="86" x2="22" y2="282" stroke="#0A84FF" stroke-opacity="0.24" stroke-width="2"/>
+    <line x1="22" y1="86" x2="22" y2="282" stroke="#64D2FF" stroke-width="2.2" stroke-linecap="round" class="v-flow"/>
+    <circle cx="22" r="3.8" fill="#64D2FF" filter="url(#glowS)">
+      <animate attributeName="cy" values="86;282" dur="3.0s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Step 1 -->
+    <!-- Stage 01 -->
     <g transform="translate(0, 68)">
-      <circle cx="28" cy="24" r="16" fill="#121C30" stroke="#0A84FF" stroke-width="1.6"/>
-      <text x="28" y="29" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#64D2FF">01</text>
-      <text x="62" y="20" class="sf" font-size="14.5" font-weight="600" fill="#F5F5F7">按领域写入 Markdown</text>
-      <text x="62" y="40" class="sf" font-size="12" fill="#8E8E93">00–07 清晰编号目录，支持任意编辑器随时记录</text>
+      <circle cx="22" cy="20" r="15" fill="#121C30" stroke="#0A84FF" stroke-width="1.6"/>
+      <text x="22" y="24.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#64D2FF">01</text>
+      <text x="52" y="16" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">全格式文档智能扫描</text>
+      <text x="52" y="34" class="sf" font-size="11.8" fill="#8E8E93">统计 MD / PDF / Excel / Word / PPT，自动发现新目录</text>
     </g>
 
-    <!-- Step 2 -->
-    <g transform="translate(0, 142)">
-      <circle cx="28" cy="24" r="16" fill="#121C30" stroke="#BF5AF2" stroke-width="1.6" stroke-dasharray="14 6" class="sync-ring"/>
-      <text x="28" y="29" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#DA8FFF">02</text>
-      <text x="62" y="20" class="sf" font-size="14.5" font-weight="600" fill="#F5F5F7">双击 Auto.bat 自动体检与摘要</text>
-      <text x="62" y="40" class="sf" font-size="12" fill="#8E8E93">自动检测锁文件与冲突，5 秒无输入默认中文提交</text>
+    <!-- Stage 02 -->
+    <g transform="translate(0, 134)">
+      <circle cx="22" cy="20" r="15" fill="#121C30" stroke="#64D2FF" stroke-width="1.6" stroke-dasharray="12 5" class="sync-ring"/>
+      <text x="22" y="24.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#64D2FF">02</text>
+      <text x="52" y="16" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">README &amp; SVG 实时联动</text>
+      <text x="52" y="34" class="sf" font-size="11.8" fill="#8E8E93">自动刷新徽章、分类表、光谱条比例与卡片进度条</text>
     </g>
 
-    <!-- Step 3 -->
-    <g transform="translate(0, 216)">
-      <circle cx="28" cy="24" r="16" fill="#121C30" stroke="#30D158" stroke-width="1.6"/>
-      <text x="28" y="29" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#63E686">03</text>
-      <text x="62" y="20" class="sf" font-size="14.5" font-weight="600" fill="#F5F5F7">安全推送至 GitHub 知识库</text>
-      <text x="62" y="40" class="sf" font-size="12" fill="#8E8E93">自动统计增删改数量，保持清晰的 commit 历史脉络</text>
+    <!-- Stage 03 -->
+    <g transform="translate(0, 200)">
+      <circle cx="22" cy="20" r="15" fill="#121C30" stroke="#BF5AF2" stroke-width="1.6"/>
+      <text x="22" y="24.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#DA8FFF">03</text>
+      <text x="52" y="16" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">智能分类提交摘要</text>
+      <text x="52" y="34" class="sf" font-size="11.8" fill="#8E8E93">剥离统计噪音，按改动目录生成清晰可读的中文记录</text>
+    </g>
+
+    <!-- Stage 04 -->
+    <g transform="translate(0, 266)">
+      <circle cx="22" cy="20" r="15" fill="#121C30" stroke="#30D158" stroke-width="1.6"/>
+      <text x="22" y="24.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#63E686">04</text>
+      <text x="52" y="16" class="sf" font-size="14" font-weight="600" fill="#F5F5F7">变基保护与安全推送</text>
+      <text x="52" y="34" class="sf" font-size="11.8" fill="#8E8E93">冲突与锁文件体检 + 自动备份分支，5 秒无人值守</text>
     </g>
   </g>
 </svg>

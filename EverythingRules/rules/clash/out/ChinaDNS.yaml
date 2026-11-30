@@ -1,0 +1,7 @@
+# UpdateTime：2025-12-06 03:07:18
+# RuleCount：4
+payload:
+  - DOMAIN-SUFFIX,doh.360.cn
+  - DOMAIN-SUFFIX,dns.alidns.com
+  - DOMAIN-SUFFIX,doh.pub
+  - IP-CIDR,1.12.12.12/32,no-resolve

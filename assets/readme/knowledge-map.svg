@@ -54,19 +54,19 @@
 
   <!-- Header Row -->
   <text x="44" y="48" class="sf" font-size="22" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">知识图谱体量分布</text>
-  <text x="44" y="70" class="sf" font-size="13" fill="#8E8E93">基于仓库真实 Markdown 文档实时统计 · 共 628 篇沉淀（含 8 大技术域 + 日常生活）</text>
-  <text x="1156" y="54" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#64D2FF">628 MD FILES · 100%</text>
+  <text x="44" y="70" class="sf" font-size="13" fill="#8E8E93">基于仓库全类型文档实时统计 · 共 636 篇沉淀（含 8 大技术域 + 日常生活）</text>
+  <text x="1156" y="54" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#64D2FF">636 DOCS · 100%</text>
 
   <!-- Apple Storage-Style Segmented Spectrum Bar (1112px total) -->
   <!-- 01 安全: 250/623=446px | 02 开发: 247/623=441px | 05 工具: 42=75px | 04 深度: 38=68px | 00 密码: 20=36px | 03 AI: 15=27px | 其余: 11=19px -->
   <g clip-path="url(#spectrumClip)">
-    <rect x="44" y="88" width="443" height="14" fill="#0A84FF"/>
-    <rect x="490" y="88" width="438" height="14" fill="#BF5AF2"/>
-    <rect x="931" y="88" width="72" height="14" fill="#64D2FF"/>
-    <rect x="1006" y="88" width="65" height="14" fill="#FF9F0A"/>
-    <rect x="1074" y="88" width="33" height="14" fill="#30D158"/>
-    <rect x="1110" y="88" width="24" height="14" fill="#FF375F"/>
-    <rect x="1137" y="88" width="19" height="14" fill="#8E8E93"/>
+    <rect x="44" y="88" width="431" height="14" fill="#0A84FF"/>
+    <rect x="478" y="88" width="427" height="14" fill="#BF5AF2"/>
+    <rect x="908" y="88" width="74" height="14" fill="#64D2FF"/>
+    <rect x="985" y="88" width="65" height="14" fill="#FF9F0A"/>
+    <rect x="1053" y="88" width="40" height="14" fill="#30D158"/>
+    <rect x="1096" y="88" width="36" height="14" fill="#FF375F"/>
+    <rect x="1135" y="88" width="21" height="14" fill="#8E8E93"/>
     <!-- Animated Specular Scan Beam -->
     <rect x="44" y="88" width="160" height="14" fill="url(#scanLight)" class="scan-beam"/>
   </g>
@@ -79,7 +79,7 @@
       <rect width="264" height="122" rx="18" fill="url(#cardM)" stroke="#0A84FF" stroke-opacity="0.34"/>
       <circle cx="22" cy="26" r="5" fill="#0A84FF" class="dot-live"/>
       <text x="36" y="31" class="sf" font-size="15.5" font-weight="600" fill="#F5F5F7">01_网络安全</text>
-      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#64D2FF">250 篇</text>
+      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#64D2FF">251 篇</text>
       <text x="18" y="58" class="sf" font-size="12" fill="#AEAEB2">CTF 解题 · 逆向 · 安卓逆向</text>
       <text x="18" y="76" class="sf" font-size="12" fill="#8E8E93">内网渗透 · 免杀 · 取证 · 加解密</text>
       <rect x="18" y="96" width="228" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
@@ -91,11 +91,11 @@
       <rect width="264" height="122" rx="18" fill="url(#cardM)" stroke="#BF5AF2" stroke-opacity="0.34"/>
       <circle cx="22" cy="26" r="5" fill="#BF5AF2" class="dot-live"/>
       <text x="36" y="31" class="sf" font-size="15.5" font-weight="600" fill="#F5F5F7">02_开发</text>
-      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#DA8FFF">247 篇</text>
+      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#DA8FFF">248 篇</text>
       <text x="18" y="58" class="sf" font-size="12" fill="#AEAEB2">C/C++ · Go · Rust · Java · Python</text>
       <text x="18" y="76" class="sf" font-size="12" fill="#8E8E93">Win32 · PE · 内核 · 前端 · 后端</text>
       <rect x="18" y="96" width="228" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
-      <rect x="18" y="96" width="225" height="6" rx="3" fill="#BF5AF2" class="bar-anim bar-d1"/>
+      <rect x="18" y="96" width="227" height="6" rx="3" fill="#BF5AF2" class="bar-anim bar-d1"/>
     </g>
 
     <!-- Card 3: 05 工具与环境 -->
@@ -103,11 +103,11 @@
       <rect width="264" height="122" rx="18" fill="url(#cardM)" stroke="#64D2FF" stroke-opacity="0.3"/>
       <circle cx="22" cy="26" r="5" fill="#64D2FF" class="dot-live"/>
       <text x="36" y="31" class="sf" font-size="15.5" font-weight="600" fill="#F5F5F7">05_工具与环境</text>
-      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#64D2FF">42 篇</text>
+      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#64D2FF">43 篇</text>
       <text x="18" y="58" class="sf" font-size="12" fill="#AEAEB2">开发环境 · 学习工具 · Burp 插件</text>
       <text x="18" y="76" class="sf" font-size="12" fill="#8E8E93">服务器运维 · CDN · VPS 与代理</text>
       <rect x="18" y="96" width="228" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
-      <rect x="18" y="96" width="84" height="6" rx="3" fill="#64D2FF" class="bar-anim bar-d2"/>
+      <rect x="18" y="96" width="94" height="6" rx="3" fill="#64D2FF" class="bar-anim bar-d2"/>
     </g>
 
     <!-- Card 4: 04 深度学习 -->
@@ -119,7 +119,7 @@
       <text x="18" y="58" class="sf" font-size="12" fill="#AEAEB2">PyTorch 实战 · 李宏毅 · 李沐</text>
       <text x="18" y="76" class="sf" font-size="12" fill="#8E8E93">神经网络阅读笔记 · DCGAN 代码</text>
       <rect x="18" y="96" width="230" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
-      <rect x="18" y="96" width="76" height="6" rx="3" fill="#FF9F0A" class="bar-anim bar-d3"/>
+      <rect x="18" y="96" width="89" height="6" rx="3" fill="#FF9F0A" class="bar-anim bar-d3"/>
     </g>
   </g>
 
@@ -130,11 +130,11 @@
       <rect width="264" height="118" rx="18" fill="url(#cardM)" stroke="#30D158" stroke-opacity="0.3"/>
       <circle cx="22" cy="26" r="5" fill="#30D158" class="dot-live"/>
       <text x="36" y="31" class="sf" font-size="15.5" font-weight="600" fill="#F5F5F7">00_密码学</text>
-      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#63E686">20 篇</text>
+      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#63E686">23 篇</text>
       <text x="18" y="56" class="sf" font-size="12" fill="#AEAEB2">JoyOfCryptography · 可证明安全</text>
       <text x="18" y="74" class="sf" font-size="12" fill="#8E8E93">信息安全数学 · ABE / PriSrv+ 论文</text>
       <rect x="18" y="94" width="228" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
-      <rect x="18" y="94" width="52" height="6" rx="3" fill="#30D158" class="bar-anim bar-d4"/>
+      <rect x="18" y="94" width="69" height="6" rx="3" fill="#30D158" class="bar-anim bar-d4"/>
     </g>
 
     <!-- Card 6: 03 AI -->
@@ -142,11 +142,11 @@
       <rect width="264" height="118" rx="18" fill="url(#cardM)" stroke="#FF375F" stroke-opacity="0.3"/>
       <circle cx="22" cy="26" r="5" fill="#FF375F" class="dot-live"/>
       <text x="36" y="31" class="sf" font-size="15.5" font-weight="600" fill="#F5F5F7">03_AI</text>
-      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#FF6482">20 篇</text>
+      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#FF6482">21 篇</text>
       <text x="18" y="56" class="sf" font-size="12" fill="#AEAEB2">苹果工作流 · AI 开发 · ComfyUI</text>
       <text x="18" y="74" class="sf" font-size="12" fill="#8E8E93">文生图提示词 · Agent Skills 集合</text>
       <rect x="18" y="94" width="228" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
-      <rect x="18" y="94" width="52" height="6" rx="3" fill="#FF375F" class="bar-anim bar-d5"/>
+      <rect x="18" y="94" width="66" height="6" rx="3" fill="#FF375F" class="bar-anim bar-d5"/>
     </g>
 
     <!-- Card 7: 06 好物分享 -->
@@ -158,7 +158,7 @@
       <text x="18" y="56" class="sf" font-size="12" fill="#AEAEB2">精选工具 · 影音娱乐 · 资源探索</text>
       <text x="18" y="74" class="sf" font-size="12" fill="#8E8E93">实用效率方案与日常好物归档</text>
       <rect x="18" y="94" width="228" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
-      <rect x="18" y="94" width="28" height="6" rx="3" fill="#5E5CE6" class="bar-anim bar-d6"/>
+      <rect x="18" y="94" width="43" height="6" rx="3" fill="#5E5CE6" class="bar-anim bar-d6"/>
     </g>
 
     <!-- Card 8: 07 问题记录 & 日常 -->
@@ -166,11 +166,11 @@
       <rect width="266" height="118" rx="18" fill="url(#cardM)" stroke="#8E8E93" stroke-opacity="0.3"/>
       <circle cx="22" cy="26" r="5" fill="#AEAEB2" class="dot-live"/>
       <text x="36" y="31" class="sf" font-size="15.5" font-weight="600" fill="#F5F5F7">07_问题与日常</text>
-      <text x="246" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#D1D1D6">2 篇</text>
+      <text x="246" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#D1D1D6">3 篇</text>
       <text x="18" y="56" class="sf" font-size="12" fill="#AEAEB2">电脑硬件排查（天选 2 掉显卡）</text>
       <text x="18" y="74" class="sf" font-size="12" fill="#8E8E93">日常生活记录与经验备忘</text>
       <rect x="18" y="94" width="230" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
-      <rect x="18" y="94" width="16" height="6" rx="3" fill="#AEAEB2" class="bar-anim bar-d7"/>
+      <rect x="18" y="94" width="25" height="6" rx="3" fill="#AEAEB2" class="bar-anim bar-d7"/>
     </g>
   </g>
 </svg>
