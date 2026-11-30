@@ -37,8 +37,8 @@
   <rect x="0.75" y="0.75" width="1198.5" height="354.5" rx="25.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
 
   <!-- Section Heading -->
-  <text x="44" y="46" class="sf" font-size="21" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">三条核心技术演进主线</text>
-  <text x="1156" y="46" text-anchor="end" class="mono" font-size="12" fill="#8E8E93">THEORY  →  PRACTICE  →  ENGINEERING</text>
+  <text x="44" y="46" class="sf" font-size="21" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">主要学习方向</text>
+  <text x="1156" y="46" text-anchor="end" class="mono" font-size="12" fill="#8E8E93">NOTES  ·  PRACTICE  ·  TOOLS</text>
 
   <!-- Track 1: 密码学与安全攻防 -->
   <g transform="translate(44, 76)">

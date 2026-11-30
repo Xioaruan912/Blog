@@ -47,8 +47,8 @@
     <g class="w-b">
       <path d="M 0 106 Q 150 84 300 106 T 600 106 T 900 106 T 1200 106 T 1500 106 T 1800 106" fill="none" stroke="url(#wave2)" stroke-width="1.8"/>
     </g>
-    <text x="600" y="44" text-anchor="middle" class="sf" font-size="16" font-weight="600" fill="#F5F5F7" letter-spacing="0.4">Keep Learning · Keep Exploring · Keep Building</text>
-    <text x="600" y="68" text-anchor="middle" class="mono" font-size="12" fill="#8E8E93">Xioaruan912 / Blog — Personal Technical Knowledge Vault</text>
+    <text x="600" y="44" text-anchor="middle" class="sf" font-size="16" font-weight="600" fill="#F5F5F7" letter-spacing="0.4">Keep Learning · Keep Recording</text>
+    <text x="600" y="68" text-anchor="middle" class="mono" font-size="12" fill="#8E8E93">Xioaruan912 / Blog — Personal Notes</text>
   </g>
   <rect x="0.75" y="0.75" width="1198.5" height="122.5" rx="21.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
 </svg>

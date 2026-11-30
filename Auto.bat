@@ -334,18 +334,18 @@ function Sync-BlogMetadata([string]$RootPath, $Inventory, [switch]$DryRun) {
     }
 
     # Top badges
-    $readme = [regex]::Replace($readme, '知识沉淀-\d+_篇(?:实战笔记|实战文档)', "知识沉淀-${total}_篇实战笔记")
-    $readme = [regex]::Replace($readme, 'alt="\d+ 篇实战笔记"', "alt=`"${total} 篇实战笔记`"")
-    $readme = [regex]::Replace($readme, '网络安全与密码学-\d+_篇深度拆解', "网络安全与密码学-${secCrypto}_篇深度拆解")
-    $readme = [regex]::Replace($readme, '系统底层与全栈开发-\d+_篇工程笔记', "系统底层与全栈开发-${c02}_篇工程笔记")
+    $readme = [regex]::Replace($readme, '笔记文档-\d+_篇', "笔记文档-${total}_篇")
+    $readme = [regex]::Replace($readme, 'alt="\d+ 篇笔记文档"', "alt=`"${total} 篇笔记文档`"")
+    $readme = [regex]::Replace($readme, '安全与密码学-\d+_篇', "安全与密码学-${secCrypto}_篇")
+    $readme = [regex]::Replace($readme, '开发笔记-\d+_篇', "开发笔记-${c02}_篇")
     $readme = [regex]::Replace($readme, 'AI_与深度学习-\d+_篇', "AI_与深度学习-${aiDl}_篇")
 
-    # 6-card panoramic navigation counts
-    $readme = [regex]::Replace($readme, '(00_密码学</a>\s*·\s*数学基石与前沿论文（)\d+( 篇）)', "`${1}${c00}`${2}")
-    $readme = [regex]::Replace($readme, '(01_网络安全</a>\s*·\s*逆向攻防与 CTF 实战（)\d+( 篇）)', "`${1}${c01}`${2}")
-    $readme = [regex]::Replace($readme, '(02_开发</a>\s*·\s*系统底层与多语言全栈（)\d+( 篇）)', "`${1}${c02}`${2}")
-    $readme = [regex]::Replace($readme, '(04_深度学习</a>\s*·\s*智能工程体系（)\d+( 篇）)', "`${1}${aiDl}`${2}")
-    $readme = [regex]::Replace($readme, '(05_工具与环境</a>\s*·\s*研发效能与自建基建（)\d+( 篇）)', "`${1}${c05}`${2}")
+    # 6-card navigation counts
+    $readme = [regex]::Replace($readme, '(00_密码学</a>（)\d+( 篇）)', "`${1}${c00}`${2}")
+    $readme = [regex]::Replace($readme, '(01_网络安全</a>（)\d+( 篇）)', "`${1}${c01}`${2}")
+    $readme = [regex]::Replace($readme, '(02_开发</a>（)\d+( 篇）)', "`${1}${c02}`${2}")
+    $readme = [regex]::Replace($readme, '(04_深度学习</a>（)\d+( 篇）)', "`${1}${aiDl}`${2}")
+    $readme = [regex]::Replace($readme, '(05_工具与环境</a>（)\d+( 篇）)', "`${1}${c05}`${2}")
     $readme = [regex]::Replace($readme, '(08_日常生活</a>（)\d+( 篇）)', "`${1}${miscGroup}`${2}")
 
     # Directory lookup table counts + auto-append newly discovered top-level categories
@@ -383,10 +383,10 @@ function Sync-BlogMetadata([string]$RootPath, $Inventory, [switch]$DryRun) {
     if (Test-Path -LiteralPath $heroPath) {
         $heroOrig = [IO.File]::ReadAllText($heroPath, $utf8)
         $hero = $heroOrig
-        $hero = [regex]::Replace($hero, 'aria-label="Xioaruan912 Blog — \d+ 篇技术知识库与实战笔记"', "aria-label=`"Xioaruan912 Blog — ${total} 篇技术知识库与实战笔记`"")
-        $hero = [regex]::Replace($hero, '沉淀 \d+ 篇系统化笔记', "沉淀 ${total} 篇系统化笔记")
+        $hero = [regex]::Replace($hero, 'aria-label="Xioaruan912 Blog — \d+ 篇个人笔记与记录"', "aria-label=`"Xioaruan912 Blog — ${total} 篇个人笔记与记录`"")
+        $hero = [regex]::Replace($hero, '共 \d+ 篇文档', "共 ${total} 篇文档")
         $hero = [regex]::Replace($hero, '(<text x="16" y="25"[^>]*>)\d+ 篇(</text>)', "`${1}${total} 篇`${2}")
-        $hero = [regex]::Replace($hero, '(<text x="178" y="25"[^>]*>)\d+ 大领域(</text>)', "`${1}${domains} 大领域`${2}")
+        $hero = [regex]::Replace($hero, '(<text x="178" y="25"[^>]*>)\d+ 大分类(</text>)', "`${1}${domains} 大分类`${2}")
         $hero = [regex]::Replace($hero, '(<text x="252" y="191"[^>]*>)\d+ DOCS(</text>)', "`${1}${total} DOCS`${2}")
         $hero = [regex]::Replace($hero, '(<text x="18" y="51"[^>]*fill="#64D2FF">)\d+ 篇 · CTF / 逆向(</text>)', "`${1}${c01} 篇 · CTF / 逆向`${2}")
         $hero = [regex]::Replace($hero, '(<text x="18" y="51"[^>]*fill="#DA8FFF">)\d+ 篇 · 内核 / 全栈(</text>)', "`${1}${c02} 篇 · 内核 / 全栈`${2}")
@@ -406,7 +406,7 @@ function Sync-BlogMetadata([string]$RootPath, $Inventory, [switch]$DryRun) {
         $mapSvg = $mapOrig
 
         $mapSvg = [regex]::Replace($mapSvg, 'aria-label="知识库 \d+ 大领域分布与体量遥测"', "aria-label=`"知识库 ${domains} 大领域分布与体量遥测`"")
-        $mapSvg = [regex]::Replace($mapSvg, '基于仓库(?:真实 Markdown |全类型)文档实时统计 · 共 \d+ 篇沉淀（含 \d+ 大技术域 \+ 日常生活）', "基于仓库全类型文档实时统计 · 共 ${total} 篇沉淀（含 ${techDomains} 大技术域 + 日常生活）")
+        $mapSvg = [regex]::Replace($mapSvg, '仓库文档实时统计 · 共 \d+ 篇（按目录分类）', "仓库文档实时统计 · 共 ${total} 篇（按目录分类）")
         $mapSvg = [regex]::Replace($mapSvg, '(<text x="1156" y="54"[^>]*>)\d+ (?:MD FILES|DOCS) · 100%(</text>)', "`${1}${total} DOCS · 100%`${2}")
 
         # Recalculate 7-segment Apple Storage-Style Spectrum Bar (total width 1112px, 3px gap x 6 = 18px -> 1094px usable)

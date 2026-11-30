@@ -53,8 +53,8 @@
   <rect x="0.75" y="0.75" width="1198.5" height="414.5" rx="25.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
 
   <!-- Header Row -->
-  <text x="44" y="48" class="sf" font-size="22" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">知识图谱体量分布</text>
-  <text x="44" y="70" class="sf" font-size="13" fill="#8E8E93">基于仓库全类型文档实时统计 · 共 636 篇沉淀（含 8 大技术域 + 日常生活）</text>
+  <text x="44" y="48" class="sf" font-size="22" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">各分类文档统计</text>
+  <text x="44" y="70" class="sf" font-size="13" fill="#8E8E93">仓库文档实时统计 · 共 636 篇（按目录分类）</text>
   <text x="1156" y="54" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#64D2FF">636 DOCS · 100%</text>
 
   <!-- Apple Storage-Style Segmented Spectrum Bar (1112px total) -->

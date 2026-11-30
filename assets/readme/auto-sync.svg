@@ -108,7 +108,7 @@
       <circle cx="22" cy="21" r="5.5" fill="#FF5F56"/>
       <circle cx="40" cy="21" r="5.5" fill="#FFBD2E"/>
       <circle cx="58" cy="21" r="5.5" fill="#27C93F"/>
-      <text x="326" y="25" text-anchor="middle" class="mono" font-size="12" fill="#A9B4C7">Auto.bat v2 — 智能知识库同步引擎</text>
+      <text x="326" y="25" text-anchor="middle" class="mono" font-size="12" fill="#A9B4C7">Auto.bat — 自动同步脚本</text>
       <circle cx="626" cy="21" r="4" fill="#30D158" class="dot-live"/>
 
       <!-- Terminal Body -->
@@ -161,8 +161,8 @@
 
   <!-- Right: 4-Stage Kinetic Sync Architecture -->
   <g transform="translate(724, 34)">
-    <text x="0" y="22" class="sf" font-size="20" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">写完即归档，数据永不滞后</text>
-    <text x="0" y="44" class="sf" font-size="12.5" fill="#8E8E93">每次同步自动重算全库指标并联动 README 与动态图谱</text>
+    <text x="0" y="22" class="sf" font-size="20" font-weight="700" fill="#F5F5F7" letter-spacing="-0.3">写完直接同步，统计自动更新</text>
+    <text x="0" y="44" class="sf" font-size="12.5" fill="#8E8E93">提交前自动统计文档数量并更新 README 与图表</text>
 
     <!-- Vertical Animated Spine -->
     <line x1="22" y1="86" x2="22" y2="282" stroke="#0A84FF" stroke-opacity="0.24" stroke-width="2"/>

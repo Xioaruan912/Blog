@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Xioaruan912 Blog — 636 篇技术知识库与实战笔记">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Xioaruan912 Blog — 636 篇个人笔记与记录">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#05060A"/>
@@ -128,34 +128,34 @@
   <!-- Left Editorial Column -->
   <g transform="translate(64, 68)">
     <!-- Status Pill (generous width, zero clipping) -->
-    <rect x="0" y="0" width="292" height="34" rx="17" fill="#0A84FF" fill-opacity="0.13" stroke="#64D2FF" stroke-opacity="0.32"/>
+    <rect x="0" y="0" width="236" height="34" rx="17" fill="#0A84FF" fill-opacity="0.13" stroke="#64D2FF" stroke-opacity="0.32"/>
     <circle cx="19" cy="17" r="4.5" fill="#30D158" class="live-dot"/>
-    <text x="34" y="21.5" class="sf" font-size="13" font-weight="600" fill="#A5D8FF" letter-spacing="0.2">Personal Knowledge Vault · 持续演进</text>
+    <text x="34" y="21.5" class="sf" font-size="13" font-weight="600" fill="#A5D8FF" letter-spacing="0.2">Personal Notes · 持续更新</text>
 
     <!-- Primary Title -->
     <text x="0" y="106" class="sf" font-size="62" font-weight="700" fill="#F5F5F7" letter-spacing="-1.8">Xioaruan912</text>
-    <text x="0" y="160" class="sf" font-size="38" font-weight="600" fill="#8E8E93" letter-spacing="-0.6">技术知识库与实战笔记</text>
+    <text x="0" y="160" class="sf" font-size="38" font-weight="600" fill="#8E8E93" letter-spacing="-0.6">个人学习笔记与日常记录</text>
 
     <!-- Luminous Accent Rule -->
     <rect x="0" y="182" width="164" height="3.5" rx="2" fill="url(#accentRule)" class="rule-glow"/>
 
     <!-- Editorial Copy -->
-    <text x="0" y="226" class="sf" font-size="16.5" fill="#AEAEB2">沉淀 636 篇系统化笔记，横跨密码学、网络安全、底层开发与 AI 工程。</text>
-    <text x="0" y="254" class="sf" font-size="16.5" fill="#AEAEB2">从可证明安全与逆向实战，到内核原理与深度学习，构建个人第二大脑。</text>
+    <text x="0" y="226" class="sf" font-size="16.5" fill="#AEAEB2">记录平时学习与折腾过程，共 636 篇文档，涵盖安全、开发、密码学与 AI。</text>
+    <text x="0" y="254" class="sf" font-size="16.5" fill="#AEAEB2">顺手整理了自用的运维脚本与代理规则，方便自己查阅和备份。</text>
 
     <!-- Metric Capsules -->
     <g transform="translate(0, 290)">
       <rect x="0" y="0" width="148" height="54" rx="15" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11"/>
       <text x="16" y="25" class="sf" font-size="19" font-weight="700" fill="#F5F5F7">636 篇</text>
-      <text x="16" y="43" class="sf" font-size="11.5" fill="#8E8E93">结构化技术笔记</text>
+      <text x="16" y="43" class="sf" font-size="11.5" fill="#8E8E93">笔记与文档</text>
 
       <rect x="162" y="0" width="148" height="54" rx="15" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11"/>
-      <text x="178" y="25" class="sf" font-size="19" font-weight="700" fill="#64D2FF">9 大领域</text>
-      <text x="178" y="43" class="sf" font-size="11.5" fill="#8E8E93">全栈知识图谱</text>
+      <text x="178" y="25" class="sf" font-size="19" font-weight="700" fill="#64D2FF">9 大分类</text>
+      <text x="178" y="43" class="sf" font-size="11.5" fill="#8E8E93">按目录归档</text>
 
       <rect x="324" y="0" width="156" height="54" rx="15" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11"/>
       <text x="340" y="25" class="sf" font-size="19" font-weight="700" fill="#30D158">Auto.bat</text>
-      <text x="340" y="43" class="sf" font-size="11.5" fill="#8E8E93">智能一键 Git 同步</text>
+      <text x="340" y="43" class="sf" font-size="11.5" fill="#8E8E93">自动统计与同步</text>
     </g>
   </g>
 
