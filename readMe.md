@@ -7,8 +7,8 @@
 <br/>
 
 <p>
-  <a href="#分类导航"><img src="https://img.shields.io/badge/笔记文档-639_篇-0A84FF?style=for-the-badge" alt="639 篇笔记文档" /></a>
-  <a href="01_网络安全"><img src="https://img.shields.io/badge/安全与密码学-277_篇-30D158?style=for-the-badge" alt="安全与密码学" /></a>
+  <a href="#分类导航"><img src="https://img.shields.io/badge/笔记文档-640_篇-0A84FF?style=for-the-badge" alt="640 篇笔记文档" /></a>
+  <a href="01_网络安全"><img src="https://img.shields.io/badge/安全与密码学-278_篇-30D158?style=for-the-badge" alt="安全与密码学" /></a>
   <a href="02_开发"><img src="https://img.shields.io/badge/开发笔记-248_篇-BF5AF2?style=for-the-badge" alt="开发笔记" /></a>
   <a href="03_AI"><img src="https://img.shields.io/badge/AI_与深度学习-59_篇-FF9F0A?style=for-the-badge" alt="AI 与深度学习" /></a>
 </p>
@@ -38,7 +38,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="00_密码学">00_密码学</a>（26 篇）</h4>
+      <h4><a href="00_密码学">00_密码学</a>（27 篇）</h4>
       <p>
         <a href="00_密码学/JoyOfCryptography">JoyOfCryptography</a> ·
         <a href="00_密码学/Introduction%20to%20Cryptographic%20Definitions-A%20Step-by-Step%20Guide%20for%20Beginners">定义导论</a> ·
@@ -106,7 +106,7 @@
 
 | 目录 | 简介 | 数量 | 入口 |
 | :--- | :--- | :---: | :--- |
-| [`00_密码学`](00_密码学) | 密码学教材与论文笔记 | `26` | [进入 →](00_密码学) |
+| [`00_密码学`](00_密码学) | 密码学教材与论文笔记 | `27` | [进入 →](00_密码学) |
 | [`01_网络安全`](01_网络安全) | CTF、逆向、渗透与取证 | `251` | [进入 →](01_网络安全) |
 | [`02_开发`](02_开发) | 编程语言、底层与前后端 | `248` | [进入 →](02_开发) |
 | [`03_AI`](03_AI) | 工作流、提示词与 Skills | `21` | [进入 →](03_AI) |

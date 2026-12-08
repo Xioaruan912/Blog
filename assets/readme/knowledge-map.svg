@@ -54,17 +54,17 @@
 
   <!-- Header Row -->
   <text x="44" y="48" class="sf" font-size="22" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">各分类文档统计</text>
-  <text x="44" y="70" class="sf" font-size="13" fill="#8E8E93">仓库文档实时统计 · 共 639 篇（按目录分类）</text>
-  <text x="1156" y="54" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#64D2FF">639 DOCS · 100%</text>
+  <text x="44" y="70" class="sf" font-size="13" fill="#8E8E93">仓库文档实时统计 · 共 640 篇（按目录分类）</text>
+  <text x="1156" y="54" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#64D2FF">640 DOCS · 100%</text>
 
   <!-- Apple Storage-Style Segmented Spectrum Bar (1112px total) -->
   <!-- 01 安全: 250/623=446px | 02 开发: 247/623=441px | 05 工具: 42=75px | 04 深度: 38=68px | 00 密码: 20=36px | 03 AI: 15=27px | 其余: 11=19px -->
   <g clip-path="url(#spectrumClip)">
     <rect x="44" y="88" width="428" height="14" fill="#0A84FF"/>
-    <rect x="475" y="88" width="425" height="14" fill="#BF5AF2"/>
-    <rect x="903" y="88" width="74" height="14" fill="#64D2FF"/>
-    <rect x="980" y="88" width="65" height="14" fill="#FF9F0A"/>
-    <rect x="1048" y="88" width="45" height="14" fill="#30D158"/>
+    <rect x="475" y="88" width="424" height="14" fill="#BF5AF2"/>
+    <rect x="902" y="88" width="74" height="14" fill="#64D2FF"/>
+    <rect x="979" y="88" width="65" height="14" fill="#FF9F0A"/>
+    <rect x="1047" y="88" width="46" height="14" fill="#30D158"/>
     <rect x="1096" y="88" width="36" height="14" fill="#FF375F"/>
     <rect x="1135" y="88" width="21" height="14" fill="#8E8E93"/>
     <!-- Animated Specular Scan Beam -->
@@ -130,11 +130,11 @@
       <rect width="264" height="118" rx="18" fill="url(#cardM)" stroke="#30D158" stroke-opacity="0.3"/>
       <circle cx="22" cy="26" r="5" fill="#30D158" class="dot-live"/>
       <text x="36" y="31" class="sf" font-size="15.5" font-weight="600" fill="#F5F5F7">00_密码学</text>
-      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#63E686">26 篇</text>
+      <text x="244" y="31" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#63E686">27 篇</text>
       <text x="18" y="56" class="sf" font-size="12" fill="#AEAEB2">JoyOfCryptography · 可证明安全</text>
       <text x="18" y="74" class="sf" font-size="12" fill="#8E8E93">信息安全数学 · ABE / PriSrv+ 论文</text>
       <rect x="18" y="94" width="228" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08"/>
-      <rect x="18" y="94" width="73" height="6" rx="3" fill="#30D158" class="bar-anim bar-d4"/>
+      <rect x="18" y="94" width="75" height="6" rx="3" fill="#30D158" class="bar-anim bar-d4"/>
     </g>
 
     <!-- Card 6: 03 AI -->
