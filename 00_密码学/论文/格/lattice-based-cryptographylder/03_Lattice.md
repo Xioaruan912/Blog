@@ -38,7 +38,7 @@ B=
 v_1&v_2&\cdots&v_m\\
 |&|&&|
 \end{bmatrix}
-\in\mathbb Z^{n\times m}
+\in\mathbb Z^{n\times m}
 $$
 我们的 整数线性组合的系数写为一个列向量
 $$
@@ -182,6 +182,8 @@ $(2,0)=3(-2,-2)+2(4,3)$ 和 $(0,1)=-2(-2,-2)-(4,3) $
 - $L_2$ 和 $L_3$ 是一个格，但是使用不同的基构成
 - $B_2$ 作为基比$B_3$ `更好` 因为$B_2$ 向量更短并且彼此正交
 
+## 好的基向量
+
 那么这里向量更短我们使用的是 欧几里得范数
 
 > 欧几里得范数
@@ -195,7 +197,7 @@ $$
 > 内积
 
 $$
-\langle v_1,v_2\rangle=0
+\langle v_1,v_2\rangle=0
 $$
 
 通过把两个基代入 可以计算出 并且比较得到 $B_2$ 认为是更好的
@@ -323,7 +325,7 @@ $$
 可以结合格的体积和维度 去预估 SVP **上界**
 $$
 \lambda_1(L)\leq
-\sqrt n\cdot\operatorname{vol}(L)^{1/n}
+\sqrt n\cdot\operatorname{vol}(L)^{1/n}
 $$
 **只要知道格的维度和体积，就可以给最短非零向量的长度提供一个上界**
 
@@ -380,7 +382,7 @@ $$
 $$
 \|b_1\|_2
 \leq
-2^{(n-1)/2}\lambda_1(L)
+2^{(n-1)/2}\lambda_1(L)
 $$
 由于第一项 关系到了 SVP，所以这里说明的其实 是我们找到的 $b_1$ 的长度 不会和 SVP 长度相差太多
 
@@ -448,7 +450,7 @@ SIVP Shortest Independent Vectors Problem  最短线性无关向量问题
 $$
 \mathrm{SIVP}_{\gamma\sqrt n}
 \leq
-\mathrm{SVP}_{\gamma}
+\mathrm{SVP}_{\gamma}
 $$
 表示 近似SIVP 可以归约到 近似SVP上
 
