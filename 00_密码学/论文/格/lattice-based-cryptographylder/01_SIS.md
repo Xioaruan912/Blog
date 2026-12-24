@@ -29,7 +29,7 @@ SIS是*Ajtai* 在1996年提出的问题
 
 ![image-20261207184510632](https://raw.githubusercontent.com/Xioaruan912/pic/main/20261207184510661.png)
 
-实际上如果没有 对 向量z的约束 我们是可以很简单的计算出 短向量z的
+实际上如果没有 对 向量$z$的约束 我们是可以很简单的计算出 短向量$z$的
 
 ## 困难性
 
@@ -57,7 +57,11 @@ SIS难题的困难性是说：
 
 ## SIS解的存在性
 
-第二个：上述定义中 如果$(B+1)^m>q^n$ 依据 **Pigeonhole Principle**效应，一定存在$z_1,z_2 \in  [-B/2,B/2]^m$ 并且 $z_1 \ne z_2$ 使得 $Az_1=Az_2(\bmod  q)$，于是我们可以找到 SIS的解 $z=z_1 - z_2$
+第二个：上述定义中 如果$(B+1)^m>q^n$ 
+
+依据 **Pigeonhole Principle**效应，一定存在$z_1,z_2 \in  [-B/2,B/2]^m$ 并且 $z_1 \ne z_2$ 使得 $Az_1=Az_2(\bmod  q)$
+
+于是我们可以找到 SIS的解 $z=z_1 - z_2$
 
 首先我们解释下 **Pigeonhole Principle** ——鸽笼原理：
 
